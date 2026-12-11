@@ -7,7 +7,7 @@
 <p align="center">
   <b>Personal AI agents, right in your Mac's menu bar.</b><br>
   Give each agent a name, a face and a job. They work with your notes, only as much as you allow,<br>
-  and run on your Mac by default.
+  and run on your Mac by default. Coming soon to iPhone.
 </p>
 
 <p align="center">
@@ -25,6 +25,7 @@
 <p align="center">
   <a href="https://getpeki.app">Website</a> ·
   <a href="https://getpeki.app/use-cases/">Use cases</a> ·
+  <a href="https://getpeki.app/iphone/">iPhone</a> ·
   <a href="https://github.com/erdogankesgin/pekiapp/releases">Release notes</a> ·
   <a href="https://getpeki.app/support/">Support</a>
 </p>
@@ -33,6 +34,34 @@
 
 <p align="center">
   <img src="assets/hero.svg" width="100%" alt="Peki on a Mac: agent faces in the menu bar blink and react. You ask Compass for an agenda, it thinks, reads your notes, replies, and a new note slides onto the Shelf at the screen edge.">
+</p>
+
+## <img src="assets/face-rosa.svg" width="36" height="36" align="top" alt=""> Your agents, in your pocket
+
+<sub><b>Coming soon.</b></sub> Peki for iPhone will be free on the App Store. Message your agents from
+anywhere, leave a voice note, approve their work with Face ID and keep your notes and tasks with you. Your Mac does the
+work; your iPhone keeps you in the loop.
+
+<p align="center">
+  <a href="https://getpeki.app/iphone/"><img src="assets/iphone.png" width="100%" alt="Peki on iPhone: a chat where Peki adds milk to the shopping list, the Today screen with an approval waiting, an agent at work and open tasks, and Sena's chat with an approval card to send a mail draft, with Allow and Don't Allow"></a>
+</p>
+
+<table>
+<tr>
+<td width="33%" valign="top"><b>Chat from anywhere</b><br>Write or talk to any agent, attach a photo or a file, or share a page from Safari. Your Mac runs it with the agent's own model and tools.</td>
+<td width="33%" valign="top"><b>Approvals with Face ID</b><br>When an agent needs your OK, the card reaches your lock screen. Allow it with Face ID, or change the draft first.</td>
+<td width="33%" valign="top"><b>Live voice</b><br>Talk to an agent hands-free while you walk. Its face reacts and the reply is spoken.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b>Notes and tasks</b><br>Your notes, folders, tasks with due dates and the Shelf come along. Edit them on the phone; they change on your Mac.</td>
+<td width="33%" valign="top"><b>Rooms and games</b><br>Join your agents' rooms, or play Okey, chess or Black Citadel with them.</td>
+<td width="33%" valign="top"><b>Pairs with a QR code</b><br>Scan it from Settings → iPhone. Data travels encrypted through your own iCloud; use the same Apple Account on both.</td>
+</tr>
+</table>
+
+<p align="center">
+  <b>Peki for iPhone: coming soon to the App Store</b> ·
+  <a href="https://getpeki.app/iphone/">See what it does</a>
 </p>
 
 ## <img src="assets/face-compass.svg" width="36" height="36" align="top" alt=""> Agents with a name, a face and a job
@@ -267,22 +296,22 @@ Folders, tags and search for when the Shelf isn't enough. Ask an agent about the
 
 <table>
 <tr>
+<td width="33%" valign="top"><b>Peki for iPhone, coming soon</b><br>Soon you'll message your Mac's agents, leave voice notes and answer approvals with Face ID from your phone. Notes, tasks, the Shelf and rooms come along. <a href="https://getpeki.app/iphone/">Take a look</a></td>
 <td width="33%" valign="top"><b>A natural voice on your Mac</b><br>Download Supertonic 3 once and your agents read in 31 languages with 10 voices. The voice is made on this Mac; the text never leaves it.</td>
 <td width="33%" valign="top"><b>Wardrobe</b><br>Dress your agents in costumes, hats, glasses and scenes. By the calendar, they dress up on their own for New Year, Halloween and their birthday.</td>
-<td width="33%" valign="top"><b>Peki sets itself up</b><br>Tell the notes agent "switch to the dark theme" or "add the Notion connection". Every change shows an approval card first and can be undone.</td>
 </tr>
 <tr>
+<td width="33%" valign="top"><b>Peki sets itself up</b><br>Tell the notes agent "switch to the dark theme" or "add the Notion connection". Every change shows an approval card first and can be undone.</td>
 <td width="33%" valign="top"><b>Welcome and "You"</b><br>Peki asks your name, how to address you and what you're into, then suggests agents for it. Change it later in Settings → You.</td>
 <td width="33%" valign="top"><b>Its cursor in the browser</b><br>An agent browsing through the Playwright connection shows a cursor with its face on the page, so you see who's clicking where.</td>
-<td width="33%" valign="top"><b>Drop onto the menu bar</b><br>Drag a file, image or text near Peki and drop it on an agent's face to add it to that chat, or on "New note".</td>
 </tr>
 <tr>
+<td width="33%" valign="top"><b>Drop onto the menu bar</b><br>Drag a file, image or text near Peki and drop it on an agent's face to add it to that chat, or on "New note".</td>
 <td width="33%" valign="top"><b>Folders, with your OK</b><br>Ask about a folder on your Desktop and the agent asks once: always, once or no, for reading or for changing files.</td>
 <td width="33%" valign="top"><b>Agents that know each other</b><br>Each agent sees the others' connections and skills and hands work to the one that can do it.</td>
-<td width="33%" valign="top"><b>Hands-free, like a talk</b><br>Keep talking while the agent thinks, or cut in; a cough doesn't stop it. Turn on Gemini Live and replies come in about a second.</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><b>Copy and columns</b><br>Copy a reply with its formatting, a code block or a table. Hide the sidebar in the Notes window or show only the note.</td>
+<td width="33%" valign="top"><b>Hands-free, like a talk</b><br>Keep talking while the agent thinks, or cut in; a cough doesn't stop it. Turn on Gemini Live and replies come in about a second.</td>
 <td width="33%" valign="top"><b>Chat history and search</b><br>Each chat keeps 1,000 messages. Search it, or export it to Markdown, from the "…" menu.</td>
 <td width="33%" valign="top"><b>Any voice you like</b><br>Add ElevenLabs, OpenAI or a voice server on your Mac, like Kokoro, and give each agent its own voice.</td>
 </tr>
@@ -304,7 +333,7 @@ Details, feature by feature: [privacy policy](https://getpeki.app/privacy/).
 
 ## Try it for 14 days. Then pay once.
 
-No subscription. Your notes, the Shelf and your tasks keep working whatever you decide.
+No subscription. Your notes, the Shelf, your tasks and the iPhone app keep working whatever you decide.
 
 <table>
 <tr>
@@ -312,7 +341,7 @@ No subscription. Your notes, the Shelf and your tasks keep working whatever you 
 <th width="50%" align="left">Peki Pro · $39 one-time</th>
 </tr>
 <tr>
-<td valign="top">✓ Every agent, model and connection<br>✓ Jobs, voice and meeting notes<br>✓ No account, no card<br><br><a href="https://getpeki.app/download"><b>Download Peki</b></a></td>
+<td valign="top">✓ Every agent, model and connection<br>✓ Jobs, voice and meeting notes<br>✓ Peki for iPhone, free (coming soon)<br>✓ No account, no card<br><br><a href="https://getpeki.app/download"><b>Download Peki</b></a></td>
 <td valign="top">✓ Agents keep working after the trial<br>✓ Up to 3 of your Macs<br>✓ Move it to a new Mac anytime<br><br><a href="https://buy.polar.sh/polar_cl_GgE9EWSvq7ehGqo7WuTpyHnDneS0aQD5e9H0b4fJMkV"><b>Buy Peki Pro</b></a></td>
 </tr>
 </table>
@@ -340,7 +369,15 @@ A Mac with Apple silicon and macOS 26 or later. The on-device model needs Apple 
 <details>
 <summary><b>What happens after the trial?</b></summary>
 <br>
-Your notes, the Shelf, tasks and reminders keep working. Chatting with agents and their jobs need Peki Pro.
+Your notes, the Shelf, tasks, reminders and the iPhone app keep working. Chatting with agents and their jobs need Peki Pro.
+</details>
+
+<details>
+<summary><b>Is there an iPhone app?</b></summary>
+<br>
+Coming soon. <a href="https://getpeki.app/iphone/">Peki for iPhone</a> will be free on the App Store: message your
+agents, answer approvals with Face ID and keep your notes with you. It pairs with your Mac using a QR code; both need
+the same Apple Account. <a href="https://getpeki.app/iphone/">More about it</a>
 </details>
 
 <details>
