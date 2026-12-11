@@ -92,7 +92,7 @@ agent. Chat in a small panel, or pop the chat out into its own window.
 
 ## <img src="assets/face-pilot.svg" width="36" height="36" align="top" alt=""> Agents that use your Mac
 
-<sub><b data-version>New in 0.9.29.</b></sub> Turn on "Computer" for an agent and it opens your apps, clicks, types and uses menus for
+Turn on "Computer" for an agent and it opens your apps, clicks, types and uses menus for
 you. The app stays in the background, your mouse stays put, and the agent's own cursor shows what it's doing.
 
 <p align="center">
@@ -294,26 +294,29 @@ Folders, tags and search for when the Shelf isn't enough. Ask an agent about the
 
 ## <img src="assets/face-atlas.svg" width="36" height="36" align="top" alt=""> And a lot more from the last month
 
+<sub><b data-version>New in 0.9.30.</b></sub> The Peki window with a live preview beside the chat, agents that use web pages,
+locked notes and a task board.
+
 <table>
+<tr>
+<td width="33%" valign="top"><b>The Peki window</b><br>Open Peki from the Dock: every agent and room in one chat window, with pins and your own groups, right next to your notes.</td>
+<td width="33%" valign="top"><b>A live preview beside the chat</b><br>Pages, slides and code your agent writes open on the right. Point at a part and say “make this red”, see what changed, undo it.</td>
+<td width="33%" valign="top"><b>Agents use web pages</b><br>An agent clicks, types and fills in forms on its own pages and, with the internet on, on websites. It asks once per site before typing.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b>Locked notes</b><br>Lock a note with Touch ID or your Mac password. Agents see only its name and ask you before they read it.</td>
+<td width="33%" valign="top"><b>A task board</b><br>Tasks can be To Do, Doing, Waiting or Done. Drag them across the board; due dates and statuses show as badges.</td>
+<td width="33%" valign="top"><b>Tables in notes</b><br>Like Apple Notes: add a table from the format bar and drag a column line to make it wider.</td>
+</tr>
+<tr>
+<td width="33%" valign="top"><b>Agents keep answering</b><br>If Claude, OpenAI or a CLI tool can't answer, the agent replies with the model on your Mac and tells you what isn't working.</td>
+<td width="33%" valign="top"><b>Meeting notes in one note</b><br>A recording opens a dated note; the recording and the summary land in it. Make the summary again, even with another model.</td>
+<td width="33%" valign="top"><b>Pictures in the chat</b><br>Gemini's and OpenAI's image models draw in the chat and edit what they drew. An agent can also put a chart into a note.</td>
+</tr>
 <tr>
 <td width="33%" valign="top"><b>Peki for iPhone, coming soon</b><br>Soon you'll message your Mac's agents, leave voice notes and answer approvals with Face ID from your phone. Notes, tasks, the Shelf and rooms come along. <a href="https://getpeki.app/iphone/">Take a look</a></td>
 <td width="33%" valign="top"><b>A natural voice on your Mac</b><br>Download Supertonic 3 once and your agents read in 31 languages with 10 voices. The voice is made on this Mac; the text never leaves it.</td>
 <td width="33%" valign="top"><b>Wardrobe</b><br>Dress your agents in costumes, hats, glasses and scenes. By the calendar, they dress up on their own for New Year, Halloween and their birthday.</td>
-</tr>
-<tr>
-<td width="33%" valign="top"><b>Peki sets itself up</b><br>Tell the notes agent "switch to the dark theme" or "add the Notion connection". Every change shows an approval card first and can be undone.</td>
-<td width="33%" valign="top"><b>Welcome and "You"</b><br>Peki asks your name, how to address you and what you're into, then suggests agents for it. Change it later in Settings → You.</td>
-<td width="33%" valign="top"><b>Its cursor in the browser</b><br>An agent browsing through the Playwright connection shows a cursor with its face on the page, so you see who's clicking where.</td>
-</tr>
-<tr>
-<td width="33%" valign="top"><b>Drop onto the menu bar</b><br>Drag a file, image or text near Peki and drop it on an agent's face to add it to that chat, or on "New note".</td>
-<td width="33%" valign="top"><b>Folders, with your OK</b><br>Ask about a folder on your Desktop and the agent asks once: always, once or no, for reading or for changing files.</td>
-<td width="33%" valign="top"><b>Agents that know each other</b><br>Each agent sees the others' connections and skills and hands work to the one that can do it.</td>
-</tr>
-<tr>
-<td width="33%" valign="top"><b>Hands-free, like a talk</b><br>Keep talking while the agent thinks, or cut in; a cough doesn't stop it. Turn on Gemini Live and replies come in about a second.</td>
-<td width="33%" valign="top"><b>Chat history and search</b><br>Each chat keeps 1,000 messages. Search it, or export it to Markdown, from the "…" menu.</td>
-<td width="33%" valign="top"><b>Any voice you like</b><br>Add ElevenLabs, OpenAI or a voice server on your Mac, like Kokoro, and give each agent its own voice.</td>
 </tr>
 </table>
 
