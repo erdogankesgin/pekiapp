@@ -294,7 +294,7 @@ Folders, tags and search for when the Shelf isn't enough. Ask an agent about the
 
 ## <img src="assets/face-atlas.svg" width="36" height="36" align="top" alt=""> And a lot more from the last month
 
-<sub><b data-version>New in 0.9.30.</b></sub> The Peki window with a live preview beside the chat, agents that use web pages,
+<sub><b data-version>New in 0.9.31.</b></sub> The Peki window with a live preview beside the chat, agents that use web pages,
 locked notes and a task board.
 
 <table>
