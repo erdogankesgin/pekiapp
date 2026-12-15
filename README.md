@@ -5,9 +5,9 @@
 <h1 align="center">Peki</h1>
 
 <p align="center">
-  <b>Personal AI agents, right in your Mac's menu bar.</b><br>
-  Give each agent a name, a face and a job. They work with your notes, only as much as you allow,<br>
-  and run on your Mac by default. Coming soon to iPhone.
+  <b>Personal AI agents that live in your Mac's menu bar.</b><br>
+  Give each agent a name, a face and a job. Talk to them, hand them work, schedule it;<br>
+  the results land on the edge of your screen as notes. On-device by default.
 </p>
 
 <p align="center">
@@ -25,7 +25,7 @@
 <p align="center">
   <a href="https://getpeki.app">Website</a> ·
   <a href="https://getpeki.app/use-cases/">Use cases</a> ·
-  <a href="https://getpeki.app/iphone/">iPhone</a> ·
+  <a href="https://getpeki.app/connections/">Connections</a> ·
   <a href="https://github.com/erdogankesgin/pekiapp/releases">Release notes</a> ·
   <a href="https://getpeki.app/support/">Support</a>
 </p>
@@ -33,304 +33,161 @@
 <br>
 
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Peki on a Mac: agent faces in the menu bar blink and react. You ask Compass for an agenda, it thinks, reads your notes, replies, and a new note slides onto the Shelf at the screen edge.">
+  <img src="assets/hero.gif" width="100%" alt="Peki's website: agents that live in your menu bar. The agents' faces in the menu bar open one by one: Sena drafts an agenda, Peki adds milk and eggs to the shopping list, Pusula plans a trip and Lokma the week's dinners. Notes wait on the Shelf at the edge of the screen.">
 </p>
 
-## <img src="assets/face-rosa.svg" width="36" height="36" align="top" alt=""> Your agents, in your pocket
+<sub><b data-version>New in 0.9.31.</b></sub> Agents that use your Mac like you do, cards in every answer, a live preview beside
+the chat, locked notes and a task board. Every change: [release notes](https://github.com/erdogankesgin/pekiapp/releases).
 
-<sub><b>Coming soon.</b></sub> Peki for iPhone will be free on the App Store. Message your agents from
-anywhere, leave a voice note, approve their work with Face ID and keep your notes and tasks with you. Your Mac does the
-work; your iPhone keeps you in the loop.
+## <img src="assets/face-compass.svg" width="36" height="36" align="top" alt=""> Every agent has a name, a face and a job
+
+Say what you want it to do, and Peki suggests a name, a face and a job. Each agent uses its own model and touches your
+notes only as much as you allow: not at all, read only, or read and write.
 
 <p align="center">
-  <a href="https://getpeki.app/iphone/"><img src="assets/iphone.png" width="100%" alt="Peki on iPhone: a chat where Peki adds milk to the shopping list, the Today screen with an approval waiting, an agent at work and open tasks, and Sena's chat with an approval card to send a mail draft, with Allow and Don't Allow"></a>
+  <img src="assets/team.png" width="100%" alt="Six agents with their faces: Sena (everyday assistant, Claude), Pusula (researches and sums up, internet on), Lokma (weekly meal plan, on this Mac), Kâtip (meeting notes), Ege (plans trips, Gemini) and Piksel (pages and slides, Claude Code). Below, you describe an agent in one sentence and Peki suggests Lokma.">
 </p>
 
 <table>
 <tr>
-<td width="33%" valign="top"><b>Chat from anywhere</b><br>Write or talk to any agent, attach a photo or a file, or share a page from Safari. Your Mac runs it with the agent's own model and tools.</td>
-<td width="33%" valign="top"><b>Approvals with Face ID</b><br>When an agent needs your OK, the card reaches your lock screen. Allow it with Face ID, or change the draft first.</td>
-<td width="33%" valign="top"><b>Live voice</b><br>Talk to an agent hands-free while you walk. Its face reacts and the reply is spoken.</td>
-</tr>
-<tr>
-<td width="33%" valign="top"><b>Notes and tasks</b><br>Your notes, folders, tasks with due dates and the Shelf come along. Edit them on the phone; they change on your Mac.</td>
-<td width="33%" valign="top"><b>Rooms and games</b><br>Join your agents' rooms, or play Okey, chess or Black Citadel with them.</td>
-<td width="33%" valign="top"><b>Pairs with a QR code</b><br>Scan it from Settings → iPhone. Data travels encrypted through your own iCloud; use the same Apple Account on both.</td>
+<td width="33%" valign="top"><b>Its own memory and jobs</b><br>An agent remembers what you tell it, sets up its own jobs (“every morning at 9”) and changes or pauses them when you ask.</td>
+<td width="33%" valign="top"><b>Skills</b><br>Twenty-eight ready-made skills, any skill from skills.sh, or the way you showed it once, saved as its own skill.</td>
+<td width="33%" valign="top"><b>A face that's alive</b><br>Faces blink, follow your cursor, think, talk with the voice and dress up for the season in the Wardrobe.</td>
 </tr>
 </table>
 
+## <img src="assets/face-scout.svg" width="36" height="36" align="top" alt=""> Ask something, get a card
+
+Scores, league tables, markets, flights, your spending. The agent answers with a card you read at a glance; when it
+asks you to pick, the buttons are right on the card. More than 200 kinds, on the Mac and on the iPhone.
+
 <p align="center">
-  <b>Peki for iPhone: coming soon to the App Store</b> ·
-  <a href="https://getpeki.app/iphone/">See what it does</a>
+  <img src="assets/cards.gif" width="100%" alt="Cards flying out from the Peki mascot: weather, a flight, a basketball score, a league table, spending, markets, a currency converter, a countdown, a checklist and a question with buttons. Questions like “How did the Lakers do last night?” bring the matching cards to the front.">
 </p>
 
-## <img src="assets/face-compass.svg" width="36" height="36" align="top" alt=""> Agents with a name, a face and a job
+## <img src="assets/face-compass.svg" width="36" height="36" align="top" alt=""> Uses your Mac the way you do
 
-Each agent is a small character you set up in a minute. Tell it what you need: it keeps that role, remembers what
-matters and works with the tools you allow.
+With the Computer ability on, an agent looks at your apps, clicks and types: it fills in forms in the browser, puts
+tables into Excel, moves files in Finder and drafts mail in Mail. To hand it a job, drop a file on its face in the
+menu bar.
+
+<p align="center">
+  <img src="assets/computer.gif" width="100%" alt="You drag November list.pdf from the desktop onto the menu bar; the agents' faces open beneath it and you drop it on Pusula. Pusula opens the invoice portal in Safari, reads three invoices and downloads the PDFs, opens Excel from Spotlight, types the table and totals it with a formula, drags the PDFs into the Invoices folder in Finder and writes a draft in Mail. In the chat, its steps tick off one by one, and it asks before sending.">
+</p>
 
 <table>
 <tr>
-<td width="46%"><img src="assets/faces.svg" width="100%" alt="Peki's face editor for the agent Compass: suggested faces, and rows of heads, eyes, mouths, tops, extras, colors and backgrounds. The faces blink and the color changes every few seconds."></td>
-<td>
+<td width="25%" valign="top"><b>Works in the background</b><br>It rarely brings the app forward; your mouse and keyboard stay yours. Its own cursor shows where it is.</td>
+<td width="25%" valign="top"><b>Every corner of the Mac</b><br>Finder, Spotlight, the Dock, menu bar icons, Mission Control and your other desktops.</td>
+<td width="25%" valign="top"><b>Asks before risky steps</b><br>Deleting, sending, buying and system settings ask for your OK every time. Limit it to the apps you pick.</td>
+<td width="25%" valign="top"><b>What stays closed</b><br>No password fields. Passwords, Keychain, System Settings and Terminal are off limits.</td>
+</tr>
+</table>
 
-**Made from one sentence.** Describe the agent and Peki suggests a name, a personality and a face. Change any part,
-the color or the background.
+## <img src="assets/face-chef.svg" width="36" height="36" align="top" alt=""> Results land on the edge of your screen
 
-**A face that reacts.** It blinks and looks around, reads while it works and looks up when it needs your OK.
+The Shelf keeps your sticky notes on the edge of the screen. When an agent finishes a job it leaves a note there, with
+a short bubble beside it. Your own notes and tasks live in the same place.
 
-**Notes, only as you allow.** No access, read, or read and change. Every change shows up in the chat with an Undo.
+<p align="center">
+  <img src="assets/shelf.png" width="100%" alt="A morning brief from Sena with tasks and due-date badges, a Launch week note behind it, and the Shelf's bubbles at the screen edge: Morning brief from Sena, Shopping list with 3 open tasks, Lisbon trip from Ege, Reading list.">
+</p>
 
-**A memory you can edit.** It remembers what you tell it to keep. Read, change or erase it anytime.
+<table>
+<tr>
+<td width="33%" valign="top"><b>Tasks with dates</b><br>Write “tomorrow at 10” and it becomes a reminder. Move tasks across To Do, Doing, Waiting and Done, or filter by <code>@person</code>.</td>
+<td width="33%" valign="top"><b>Locked notes</b><br>Lock a note with Touch ID. Agents see only its name and ask you before they read it.</td>
+<td width="33%" valign="top"><b>The Notes window</b><br>Folders, tags, search, tables, attachments and voice recordings, opened from the Dock.</td>
+</tr>
+</table>
 
-**Always one click away.** Up to three agents get their own circle in the menu bar, next to Peki, the built-in notes
-agent. Chat in a small panel, or pop the chat out into its own window.
+## <img src="assets/face-rosa.svg" width="36" height="36" align="top" alt=""> Lives on your Mac, goes where you go
+
+Agents, notes and keys stay on your Mac. Your iPhone and Apple Watch reach them over an end-to-end encrypted path;
+while the Mac sleeps, your own server can answer. <sub><b>iPhone, Watch and server: coming soon.</b></sub>
+
+<p align="center">
+  <img src="assets/devices.png" width="100%" alt="Peki on the Mac (the Peki window with chats), on the iPhone (the Today screen), on the Apple Watch (Sena talking) and your own server (a small box with a padlock), each with a short description.">
+</p>
+
+<p align="center">
+  <img src="assets/flow.png" width="80%" alt="A whiteboard sketch of what travels where: your message is signed and encrypted on your iPhone and goes through your own iCloud to your Mac; on the same Wi-Fi it goes straight to the Mac. An optional server of your own holds a sealed copy. Peki's servers: none.">
+</p>
+
+## <img src="assets/face-pixel.svg" width="36" height="36" align="top" alt=""> See what your agent makes, right beside it
+
+Pages, slides, Word, Excel or PDF: the agent writes into its own folder, and the file opens live on the right of the
+Peki window. Point at a spot, say “make this green”, see what changed, and undo it if you don't like it.
+
+<p align="center">
+  <img src="assets/window.png" width="100%" alt="The Peki window: on the left the sidebar with pinned agents, agents and rooms; in the middle Piksel's chat, where it wrote a one-page site and then made the order button green; on the right the live preview of the café page with an Updated bar and Undo.">
+</p>
+
+## <img src="assets/face-scribe.svg" width="36" height="36" align="top" alt=""> Hand off the routine, get on with your day
+
+Say “sum up my day every morning at 8:30” and the agent sets up the job itself. If you like, it writes only when
+there's something to say and stays quiet otherwise.
+
+<p align="center">
+  <img src="assets/day.png" width="100%" alt="A day on a timeline from 07:00 to 22:00: a morning brief at 08:30, the inbox with 2 drafts waiting, a quiet check on the euro that had nothing to say, meeting notes with a summary, and the weekly menu with what's missing added to the shopping list.">
+</p>
+
+## <img src="assets/face-moss.svg" width="36" height="36" align="top" alt=""> Pick your model
+
+Peki works right away with your Mac's own model: no key, no account. If you like, give each agent its own model.
+
+<table>
+<tr>
+<td width="56%" valign="top">
+
+<b>On this Mac</b><br>Apple's on-device model. The default and free; nothing leaves your Mac.<br><br>
+<b>Bring your own key</b><br>Claude API, OpenAI API, Gemini API. The key stays in your Keychain; Settings shows your usage.<br><br>
+<b>Your subscription</b><br>Claude Code, Codex, Gemini CLI, OpenCode, Cursor Agent. Peki runs the tool you signed in to once in Terminal; it never sees your login.<br><br>
+<b>Local</b><br>Ollama and LM Studio, on your computer or network.
+
+Pick a reasoning effort per agent. If its model can't answer, the agent replies with your Mac's model and tells you what
+isn't working. With a cloud model, the agent's header always says which company it goes to.
 
 </td>
+<td width="44%" valign="top"><img src="assets/models.gif" width="100%" alt="Sena's model picker moving through Apple on device, Claude Opus 5.5, GPT-6.1 Sol, Claude Code and Ollama; the badge under Sena's name changes from On this Mac to Goes to Anthropic, Goes to OpenAI, Claude Code, your subscription, and Local server."></td>
 </tr>
 </table>
 
-## <img src="assets/face-pilot.svg" width="36" height="36" align="top" alt=""> Agents that use your Mac
+## <img src="assets/face-atlas.svg" width="36" height="36" align="top" alt=""> Use cases
 
-Turn on "Computer" for an agent and it opens your apps, clicks, types and uses menus for
-you. The app stays in the background, your mouse stays put, and the agent's own cursor shows what it's doing.
-
-<p align="center">
-  <img src="assets/computer.gif" width="800" alt="Compass, an agent, fills in an expense form in the browser from a receipt. Its own cursor with its face clicks the fields and picks a category; before sending it asks, and sends after you allow it.">
-</p>
+Each one starts with an agent and a sentence. The people are made up; every step is in Peki today. More on
+[getpeki.app/use-cases](https://getpeki.app/use-cases/).
 
 <table>
 <tr>
-<td width="33%" valign="top"><b>Works in the background</b><br>It reads the window and presses buttons without bringing the app forward or moving your pointer. A cursor with the agent's face shows where it clicks.</td>
-<td width="33%" valign="top"><b>Menus, text and drags</b><br>It runs menu commands, selects and replaces text, moves files into folders in Finder and expands rows. It checks that what it typed actually landed.</td>
-<td width="33%" valign="top"><b>Web pages too</b><br>It clicks and scrolls in Chrome and Safari. If the window is on another desktop it switches there through the Dock and comes back when done.</td>
+<td width="50%" valign="top"><img src="assets/use-score.png" width="100%" alt="A live score card: Harbor SC 2, Ridge FC 1 in the 78th minute, goal scorers and possession."><br><b>The score, as a card.</b> “What's the score in tonight's match? Show the line-ups too.”</td>
+<td width="50%" valign="top"><img src="assets/use-room.png" width="100%" alt="A room called Mountain weekend: Ege finds an $18 train and sunny weather, Pusula checks when you're free, Lokma plans the picnic; emoji reactions under their messages."><br><b>A weekend planned in a room.</b> Three agents hear each other and react to what the others say.</td>
 </tr>
 <tr>
-<td width="33%" valign="top"><b>Sees the screen, if you want</b><br>With "See the screen too", an agent on a model that can see images looks at the window's picture and clicks by position.</td>
-<td width="33%" valign="top"><b>Asks before it matters</b><br>Deleting, sending or buying needs your OK every time. Password fields, password managers, System Settings and terminals are off-limits.</td>
-<td width="33%" valign="top"><b>Only the apps you pick</b><br>Off by default, per agent, with the Accessibility permission. Limit an agent to a few apps; anything else shows an approval card first.</td>
+<td width="50%" valign="top"><img src="assets/use-slides.png" width="100%" alt="Six slide thumbnails of an investor deck and two file chips: investor-deck.pptx and a 6-page PDF."><br><b>From notes to a deck.</b> “Turn my launch note into a six-slide investor deck, saved as PowerPoint and PDF.”</td>
+<td width="50%" valign="top"><img src="assets/use-lock.png" width="62%" alt="An iPhone lock screen at 8:01 with a notification: Kâtip, Morning brief: 3 meetings, 2 emails waiting for a reply."><br><b>Morning brief on the lock screen.</b> Your Mac writes it at 8; you read it before you sit down.</td>
 </tr>
 </table>
 
 <p align="center">
-  <img src="assets/computer.png" width="680" alt="Pilot's chat: it added today's coffee to the Expenses table in Numbers; next to it, the list of what it did: opened Numbers, looked at the window, clicked, typed and pressed Return">
+  <img src="assets/game.png" width="70%" alt="Black Citadel, a card game: the dragon Malakor above four skill cards, with agents around the table cheering each other on.">
 </p>
+<p align="center"><sub>Game night: your agents play with you, and against the dragon Malakor in Black Citadel. Coming soon on iPhone.</sub></p>
 
-## <img src="assets/face-pixel.svg" width="36" height="36" align="top" alt=""> Agents that make things
-
-Ask for a page, a deck or a spreadsheet and get a real file: in its own folder, ready
-to open, with an Undo.
-
-<p align="center">
-  <img src="assets/files.svg" width="100%" alt="You ask Sunny for a five-slide launch deck saved as PowerPoint and PDF. It writes the deck, then saves a PowerPoint and a PDF; each file appears as a chip in the chat and in its folder, next to a preview of the first slide.">
-</p>
-
-<table>
-<tr>
-<td width="33%" valign="top"><b>Pages and decks</b><br>A landing page or a slide deck in one file. It checks the page at desktop and phone width and fixes what it finds.</td>
-<td width="33%" valign="top"><b>Word, Excel, PowerPoint</b><br>Documents, spreadsheets with formulas and 16:9 decks that open in Office, Pages, Numbers and Keynote.</td>
-<td width="33%" valign="top"><b>PDF tools</b><br>Merge, split, rotate, watermark, fill in forms, or read the number off a scanned invoice.</td>
-</tr>
-<tr>
-<td width="33%" valign="top"><b>Images and GIFs</b><br>Crop, resize, convert or remove a background on this Mac. Make a social image or a small animated GIF.</td>
-<td width="33%" valign="top"><b>Reads your files</b><br>Hand it a Word, Excel, PowerPoint or PDF file and it reads the tables, the slides and the speaker notes.</td>
-<td width="33%" valign="top"><b>Its own folder</b><br>It works only in its folder inside the one you pick and runs no commands. Every change has an Undo; deleted files come back for 7 days.</td>
-</tr>
-</table>
-
-## <img src="assets/face-scribe.svg" width="36" height="36" align="top" alt=""> Hand off the routine
-
-Agents work on a schedule or when you ask, and leave the result where you'll see it.
-
-<table>
-<tr>
-<td>
-
-**Just ask.** "Every weekday at 9, brief me" sets up the job. "Make it 10" moves it, "pause it for a while" pauses
-it. Each change is a chip you can undo.
-
-**Any rhythm.** Every day, weekdays, once a week, every few hours, or once at a set time. Or set it up yourself in
-the agent's Jobs list.
-
-**Hand over a note.** Right-click a note and choose Assign to an Agent. Files you attach go along with the job.
-
-**Meeting notes.** Record a meeting. It is transcribed on this Mac, and an agent writes down the decisions and action
-items.
-
-**Results where you want them.** In the chat, in your notes, or as a sticky note on your Shelf, with a bubble under the
-agent's face and a notification you can reply to.
-
-</td>
-<td width="46%"><img src="assets/agent-panel.png" width="100%" alt="An agent in the menu bar sets up its own job: a morning brief every weekday at 9:00"></td>
-</tr>
-</table>
-
-## <img src="assets/face-compass.svg" width="36" height="36" align="top" alt=""> Your calendar, reminders and mail
-
-Turn them on per agent. Peki reads them from the apps on this Mac; it never connects to
-Google or your mail server.
-
-<p align="center">
-  <img src="assets/calendar.svg" width="100%" alt="You ask Compass what's on tomorrow and to put the dentist in at 2. It looks at your calendar, lists stand-up and lunch, and the dentist appointment slides into tomorrow's calendar at 14:00.">
-</p>
-
-<table>
-<tr>
-<td width="33%" valign="top"><b>Calendar</b><br>Reads the calendars on this Mac (iCloud, Google, Outlook), finds free time and adds events when you ask.</td>
-<td width="33%" valign="top"><b>Reminders</b><br>Adds reminders with a time and checks them off. They reach your iPhone through iCloud.</td>
-<td width="33%" valign="top"><b>Mail</b><br>Reads and summarizes Apple Mail and opens reply drafts for you. It can't send, delete or move a message.</td>
-</tr>
-</table>
-
-## <img src="assets/face-rosa.svg" width="36" height="36" align="top" alt=""> Talk to your agents
-
-Agents can answer out loud while their face talks along. Or go hands-free: say the agent's name and ask.
-
-<table>
-<tr>
-<td width="46%"><img src="assets/voice.png" width="100%" alt="Compass in hands-free mode: a banner says to start with “Compass, …”, you asked what's on today, and its spoken reply has a speaker button"></td>
-<td>
-
-**Replies read aloud.** After a voice message, always, or when you press 🔊. Pick the voice, speed and pitch for each
-agent. The first sentence plays while the rest of the reply is still coming.
-
-**Hands-free.** Right-click an agent in the menu bar and choose Talk Hands-Free. Start with its name: "Compass,
-what's on today?" Say the name while it's talking and it stops to listen.
-
-**Made on this Mac.** Voices and transcription run on your Mac. Gemini's voices are optional, per agent, and clearly
-marked.
-
-**The mic is yours.** It turns on only when you start, and stops when you finish or after three quiet minutes.
-
-</td>
-</tr>
-</table>
-
-## <img src="assets/face-atlas.svg" width="36" height="36" align="top" alt=""> Agents that work together
-
-Your agents can ask each other, share out the work and talk things over in rooms.
-
-<p align="center">
-  <img src="assets/room.png" width="680" alt="A chat room called Saturday: you ask everyone for ideas. Peki lists the open shopping items, Compass plans the morning and gives Peki a thumbs-up, Chef suggests dinner and you react with a heart">
-</p>
-
-<table>
-<tr>
-<td width="33%" valign="top"><b>Ask another agent</b><br>An agent asks the one that knows: "Ask Chef what we can cook tonight." The one asked only reads, and Peki checks with you before your notes reach another company.</td>
-<td width="33%" valign="top"><b>Share out the work</b><br>On larger models an agent can give parts of a job to your other agents, run them at the same time and bring the results together.</td>
-<td width="33%" valign="top"><b>Hand off a job</b><br>When a job is done, its result can go to another agent: Scribe writes the meeting notes, Compass pulls out the tasks, in one note.</td>
-</tr>
-<tr>
-<td width="33%" valign="top"><b>Rooms that chat</b><br>Several rooms, each with its own agents and topic. The best-suited agent answers; call one by name, or say "everyone".</td>
-<td width="33%" valign="top"><b>Tasks and design reviews</b><br>A Tasks room has a lead who hands out work. In a Design review one agent drafts, the others critique, and the design you approve lands on your Shelf.</td>
-<td width="33%" valign="top"><b>Reactions and small talk</b><br>When an emoji is enough, they react instead of replying. Let them chat among themselves for a few turns, and "Summarize" leaves the gist on your Shelf.</td>
-</tr>
-</table>
-
-## <img src="assets/face-pixel.svg" width="36" height="36" align="top" alt=""> Internet, skills and connections
-
-Turned on per agent, and off until you do. A tool that changes something waits for your OK.
-
-<p align="center">
-  <img src="assets/approval.png" width="400" alt="An approval card in the chat: Compass wants to create an issue in Linear, with Allow, Don't Allow and Always allow this tool">
-  &nbsp;
-  <img src="assets/catalog.png" width="356" alt="Popular connections: Notion, Fireflies, Granola, Linear and Todoist, each with a Connect button, and the agents that use them">
-</p>
-
-<table>
-<tr>
-<td width="25%" valign="top"><b>The web</b><br>Search and read pages. Instructions written on pages are not followed.</td>
-<td width="25%" valign="top"><b>Connections</b><br>53 ready-made MCP servers like Notion, Linear or Fireflies, or any other. Connect signs you in through your browser.</td>
-<td width="25%" valign="top"><b>Skills</b><br>28 ready-made skills, any from skills.sh, or your own <code>SKILL.md</code>. A skill's connection is set up only with your OK.</td>
-<td width="25%" valign="top"><b>Asks before it acts</b><br>Tools that only read run without asking. Allow a tool for one agent, for all, or for one job.</td>
-</tr>
-</table>
-
-<p align="center"><a href="https://getpeki.app/connections/">More on connections and skills →</a></p>
-
-## <img src="assets/face-moss.svg" width="36" height="36" align="top" alt=""> Your model, your choice
-
-Every agent can use a different model. Start with the one already on your Mac.
-
-<table>
-<tr><td><b>Built in</b></td><td>Apple's on-device model</td><td>Free, private, works offline. The default.</td></tr>
-<tr><td><b>Local server</b></td><td>Ollama · LM Studio</td><td>Bigger open models, still on your network.</td></tr>
-<tr><td><b>Your API key</b></td><td>Claude · OpenAI · Gemini</td><td>Keys stay in your Keychain.</td></tr>
-<tr><td><b>Your subscription</b></td><td>Claude Code · Codex · Gemini CLI · OpenCode · Cursor Agent</td><td>Use the plan you already pay for.</td></tr>
-</table>
-
-## <img src="assets/face-chef.svg" width="36" height="36" align="top" alt=""> Your notes, at the edge of your screen
-
-The Shelf is a slim glass strip at the side of your screen. Point at it and your notes slide out; click one to open
-it. Your agents' results land here too.
-
-<p align="center">
-  <img src="assets/shelf.png" width="730" alt="The Shelf: an open note with tasks and due dates next to a column of notes from you and your agents">
-</p>
-
-<table>
-<tr>
-<td width="33%" valign="top"><b>Tasks with dates</b><br>A line that starts with <code>- [ ]</code> is a task. Type "tomorrow at 10" and it becomes a reminder.</td>
-<td width="33%" valign="top"><b>Always within reach</b><br>Open a note without switching apps, tear it off to keep it on screen, or turn the Shelf off.</td>
-<td width="33%" valign="top"><b>Voice and files</b><br>Record audio straight into a note, or add PDFs and images. Recordings are transcribed on this Mac.</td>
-</tr>
-</table>
-
-## <img src="assets/face-ledger.svg" width="36" height="36" align="top" alt=""> Every note in one window
-
-Folders, tags and search for when the Shelf isn't enough. Ask an agent about the note you're reading, right next to it.
-
-<p align="center">
-  <img src="assets/notes-window.png" width="100%" alt="The Notes window with folders, tags, a list of notes and an open note with tasks">
-</p>
-
-<table>
-<tr>
-<td width="33%" valign="top"><b>Folders and tags</b><br>Drag notes into folders. Tag suggestions come from the on-device model.</td>
-<td width="33%" valign="top"><b>Search that understands</b><br>All your words, "exact phrases", #tags and -exclusions, with the matching line highlighted.</td>
-<td width="33%" valign="top"><b>Formatting as you type</b><br>Bold, lists, headings and links with the usual shortcuts; the marks stay out of sight.</td>
-</tr>
-</table>
-
-## <img src="assets/face-atlas.svg" width="36" height="36" align="top" alt=""> And a lot more from the last month
-
-<sub><b data-version>New in 0.9.31.</b></sub> The Peki window with a live preview beside the chat, agents that use web pages,
-locked notes and a task board.
-
-<table>
-<tr>
-<td width="33%" valign="top"><b>The Peki window</b><br>Open Peki from the Dock: every agent and room in one chat window, with pins and your own groups, right next to your notes.</td>
-<td width="33%" valign="top"><b>A live preview beside the chat</b><br>Pages, slides and code your agent writes open on the right. Point at a part and say “make this red”, see what changed, undo it.</td>
-<td width="33%" valign="top"><b>Agents use web pages</b><br>An agent clicks, types and fills in forms on its own pages and, with the internet on, on websites. It asks once per site before typing.</td>
-</tr>
-<tr>
-<td width="33%" valign="top"><b>Locked notes</b><br>Lock a note with Touch ID or your Mac password. Agents see only its name and ask you before they read it.</td>
-<td width="33%" valign="top"><b>A task board</b><br>Tasks can be To Do, Doing, Waiting or Done. Drag them across the board; due dates and statuses show as badges.</td>
-<td width="33%" valign="top"><b>Tables in notes</b><br>Like Apple Notes: add a table from the format bar and drag a column line to make it wider.</td>
-</tr>
-<tr>
-<td width="33%" valign="top"><b>Agents keep answering</b><br>If Claude, OpenAI or a CLI tool can't answer, the agent replies with the model on your Mac and tells you what isn't working.</td>
-<td width="33%" valign="top"><b>Meeting notes in one note</b><br>A recording opens a dated note; the recording and the summary land in it. Make the summary again, even with another model.</td>
-<td width="33%" valign="top"><b>Pictures in the chat</b><br>Gemini's and OpenAI's image models draw in the chat and edit what they drew. An agent can also put a chart into a note.</td>
-</tr>
-<tr>
-<td width="33%" valign="top"><b>Peki for iPhone, coming soon</b><br>Soon you'll message your Mac's agents, leave voice notes and answer approvals with Face ID from your phone. Notes, tasks, the Shelf and rooms come along. <a href="https://getpeki.app/iphone/">Take a look</a></td>
-<td width="33%" valign="top"><b>A natural voice on your Mac</b><br>Download Supertonic 3 once and your agents read in 31 languages with 10 voices. The voice is made on this Mac; the text never leaves it.</td>
-<td width="33%" valign="top"><b>Wardrobe</b><br>Dress your agents in costumes, hats, glasses and scenes. By the calendar, they dress up on their own for New Year, Halloween and their birthday.</td>
-</tr>
-</table>
-
-Every change, release by release: [release notes](https://github.com/erdogankesgin/pekiapp/releases).
-
-## <img src="assets/face-peki.svg" width="36" height="36" align="top" alt=""> Private by default
+## <img src="assets/face-peki.svg" width="36" height="36" align="top" alt=""> It asks before anything important
 
 **No server, no account, no tracking.** Your notes are encrypted on your Mac, and nothing leaves it unless you turn a
 feature on.
 
-- **On-device first.** The default model runs on your Mac. Cloud models stay off until you add a key.
-- **You see what leaves.** Internet, connections and cloud models are per agent, and each agent's header says when
-  they're on.
-- **No tracking, anywhere.** No analytics in the app, and the website sets no cookies.
+<p align="center">
+  <img src="assets/trust.png" width="100%" alt="An approval card: Sena is waiting for your OK to send a mail draft, with Allow and Don't Allow. Beside it: this Mac first, every ability is per agent, Peki has no server, every change can be undone, and a list of changes with Undo links.">
+</p>
+
+- **This Mac first.** The default model runs on your Mac. Cloud models stay off until you add a key or sign in.
+- **Every ability per agent.** Internet, files, calendar, mail, connections and using your Mac are off until you turn
+  them on, and the agent's header says when they're on.
+- **Every change can be undone.** Notes, calendar entries, files and settings an agent changes show up as chips in
+  the chat with Undo.
 
 Details, feature by feature: [privacy policy](https://getpeki.app/privacy/).
 
@@ -437,7 +294,9 @@ isn't published here.
 
 Peki includes or downloads open-source components: [Noty](https://github.com/aimen08/noty) (the Shelf and the note
 editor are adapted from it), [whisper.cpp](https://github.com/ggml-org/whisper.cpp) with OpenAI's Whisper model and
-Silero VAD, and [Sparkle](https://sparkle-project.org). Their licenses are in the app's About window.
+Silero VAD, [ONNX Runtime](https://onnxruntime.ai) with the Supertonic 3 voice,
+[Smart Turn](https://github.com/pipecat-ai/smart-turn), [ThinkingOrbs](https://github.com/haplollc/ThinkingOrbs) and
+[Sparkle](https://sparkle-project.org). Their licenses are in the app's About window.
 
 <br>
 
