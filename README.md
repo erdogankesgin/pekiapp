@@ -104,7 +104,7 @@ a short bubble beside it. Your own notes and tasks live in the same place.
 ## <img src="assets/face-rosa.svg" width="36" height="36" align="top" alt=""> Lives on your Mac, goes where you go
 
 Agents, notes and keys stay on your Mac. Your iPhone and Apple Watch reach them over an end-to-end encrypted path;
-while the Mac sleeps, your own server can answer. <sub><b>iPhone, Watch and server: coming soon.</b></sub>
+while the Mac sleeps, your own server can answer. <sub><b><a href="https://apps.apple.com/app/id6837438719">iPhone: on the App Store</a>. Watch: with the next iPhone update. Server: coming soon.</b></sub>
 
 <p align="center">
   <img src="assets/devices.png" width="100%" alt="Peki on the Mac (the Peki window with chats), on the iPhone (the Today screen), on the Apple Watch (Sena talking) and your own server (a small box with a padlock), each with a short description.">
@@ -172,7 +172,7 @@ Each one starts with an agent and a sentence. The people are made up; every step
 <p align="center">
   <img src="assets/game.png" width="70%" alt="Black Citadel, a card game: the dragon Malakor above four skill cards, with agents around the table cheering each other on.">
 </p>
-<p align="center"><sub>Game night: your agents play with you, and against the dragon Malakor in Black Citadel. Coming soon on iPhone.</sub></p>
+<p align="center"><sub>Game night: your agents play with you, and against the dragon Malakor in Black Citadel. On iPhone.</sub></p>
 
 ## <img src="assets/face-peki.svg" width="36" height="36" align="top" alt=""> It asks before anything important
 
@@ -201,7 +201,7 @@ No subscription. Your notes, the Shelf, your tasks and the iPhone app keep worki
 <th width="50%" align="left">Peki Pro · $39 one-time</th>
 </tr>
 <tr>
-<td valign="top">✓ Every agent, model and connection<br>✓ Jobs, voice and meeting notes<br>✓ Peki for iPhone, free (coming soon)<br>✓ No account, no card<br><br><a href="https://getpeki.app/download"><b>Download Peki</b></a></td>
+<td valign="top">✓ Every agent, model and connection<br>✓ Jobs, voice and meeting notes<br>✓ Peki for iPhone, free<br>✓ No account, no card<br><br><a href="https://getpeki.app/download"><b>Download Peki</b></a></td>
 <td valign="top">✓ Agents keep working after the trial<br>✓ Up to 3 of your Macs<br>✓ Move it to a new Mac anytime<br><br><a href="https://buy.polar.sh/polar_cl_GgE9EWSvq7ehGqo7WuTpyHnDneS0aQD5e9H0b4fJMkV"><b>Buy Peki Pro</b></a></td>
 </tr>
 </table>
@@ -235,9 +235,9 @@ Your notes, the Shelf, tasks, reminders and the iPhone app keep working. Chattin
 <details>
 <summary><b>Is there an iPhone app?</b></summary>
 <br>
-Coming soon. <a href="https://getpeki.app/iphone/">Peki for iPhone</a> will be free on the App Store: message your
+Yes. <a href="https://apps.apple.com/app/id6837438719">Peki for iPhone</a> is free on the App Store: message your
 agents, answer approvals with Face ID and keep your notes with you. It pairs with your Mac using a QR code; both need
-the same Apple Account. <a href="https://getpeki.app/iphone/">More about it</a>
+the same Apple Account. <a href="https://getpeki.app/devices/#iphone">More about it</a>
 </details>
 
 <details>
