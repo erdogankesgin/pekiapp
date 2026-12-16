@@ -36,7 +36,7 @@
   <img src="assets/hero.gif" width="100%" alt="Peki's website: agents that live in your menu bar. The agents' faces in the menu bar open one by one: Sena drafts an agenda, Peki adds milk and eggs to the shopping list, Pusula plans a trip and Lokma the week's dinners. Notes wait on the Shelf at the edge of the screen.">
 </p>
 
-<sub><b data-version>New in 0.9.31.</b></sub> Agents that use your Mac like you do, cards in every answer, a live preview beside
+<sub><b data-version>New in 1.0.0.</b></sub> Agents that use your Mac like you do, cards in every answer, a live preview beside
 the chat, locked notes and a task board. Every change: [release notes](https://github.com/erdogankesgin/pekiapp/releases).
 
 ## <img src="assets/face-compass.svg" width="36" height="36" align="top" alt=""> Every agent has a name, a face and a job
